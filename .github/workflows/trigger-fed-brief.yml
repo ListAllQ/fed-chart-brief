@@ -2,7 +2,7 @@ name: Trigger Private Fed Brief
 
 on:
   schedule:
-    - cron: "50 21 * * 1-5"
+    - cron: "*/7 * * * *"
   workflow_dispatch:
 
 jobs:
